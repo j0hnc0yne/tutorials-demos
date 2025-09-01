@@ -35,7 +35,7 @@ docker ps
 
 6. Time to build a node app, first install NVM
 ```bash
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash`
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
 ```
 
 7. Load nvm
